@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#efebe9"/>
+  <ellipse cx="200" cy="160" rx="120" ry="20" fill="#e0e0e0" stroke="#bdbdbd" stroke-width="1"/>
+  <ellipse cx="200" cy="130" rx="80" ry="35" fill="#ffcc80"/>
+  <ellipse cx="200" cy="125" rx="75" ry="30" fill="#ffe0b2"/>
+  <ellipse cx="200" cy="120" rx="30" ry="20" fill="#ffffff"/>
+  <ellipse cx="200" cy="118" rx="15" ry="10" fill="#ff8f00"/>
+  <ellipse cx="155" cy="125" rx="20" ry="10" fill="#66bb6a" opacity="0.6"/>
+  <ellipse cx="245" cy="125" rx="15" ry="8" fill="#ef5350" opacity="0.5"/>
+  <text x="200" y="220" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#4e342e">B&#225;nh m&#236; &#7889;p la</text>
+</svg>

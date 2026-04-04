@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Cây Bàng - Đặt Bàn</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <h1>Cafe C&acirc;y B&agrave;ng</h1>
+            <span class="tagline">C&agrave; ph&ecirc; ngon, kh&ocirc;ng gian b&igrave;nh d&acirc;n &bull; Ph&#432;&#7901;ng 5, Ch&aacute;nh H&#432;ng, TP.HCM</span>
+        </div>
+
+        <div id="navbar">
+            <ul>
+                <li><a href="index.html">Trang Ch&#7911;</a></li>
+                <li><a href="about.html">Gi&#7899;i Thi&#7879;u</a></li>
+                <li><a href="menu.html">Th&#7921;c &#272;&#417;n</a></li>
+                <li><a href="contact.html">Li&ecirc;n H&#7879;</a></li>
+                <li><a href="booking.html" class="active">&#272;&#7863;t B&agrave;n</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div id="content">
+            <p class="page-subtitle"><a href="index.html">Trang ch&#7911;</a> &raquo; &#272;&#7863;t b&agrave;n</p>
+
+            <h2>&#272;&#7863;t B&agrave;n</h2>
+            <p>Vui l&ograve;ng &#273;i&#7873;n form b&ecirc;n d&#432;&#7899;i &#273;&#7875; &#273;&#7863;t b&agrave;n tr&#432;&#7899;c.</p>
+
+            <form id="bookingForm" action="#" method="post" enctype="multipart/form-data" style="max-width: 600px;">
+                <input type="hidden" name="form_id" value="booking_form_001">
+
+                <fieldset>
+                    <legend>Th&ocirc;ng Tin C&aacute; Nh&acirc;n</legend>
+                    
+                    <p>
+                        <label for="fullname">H&#7885; v&agrave; t&ecirc;n: *</label><br>
+                        <input type="text" id="fullname" name="fullname" required pattern="[A-Za-zÀ-ỹ\s]{2,50}" title="Vui lòng nhập họ tên (2-50 ký tự)" placeholder="Nguyễn Văn A">
+                    </p>
+                    
+                    <p>
+                        <label for="email">Email: *</label><br>
+                        <input type="email" id="email" name="email" required placeholder="example@gmail.com" title="Vui lòng nhập email hợp lệ">
+                    </p>
+                    
+                    <p>
+                        <label for="phone">S&#7889; &#273;i&#7879;n tho&#7841;i: *</label><br>
+                        <input type="tel" id="phone" name="phone" required pattern="[0-9]{10,11}" title="Vui lòng nhập số điện thoại 10-11 số" placeholder="0909123456">
+                    </p>
+                    
+                    <p>
+                        <label for="password">M&#7853;t kh&#7849;u (&#273;&#7875; t&#7841;o t&agrave;i kho&#7843;n):</label><br>
+                        <input type="password" id="password" name="password" minlength="6" placeholder="Tối thiểu 6 ký tự">
+                    </p>
+                    
+                    <p>
+                        <label for="dob">Ng&agrave;y sinh:</label><br>
+                        <input type="date" id="dob" name="dob" min="1920-01-01" max="2010-12-31">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Th&ocirc;ng Tin &#272;&#7863;t B&agrave;n</legend>
+                    
+                    <p>
+                        <label for="guests">S&#7889; ng&#432;&#7901;i: *</label><br>
+                        <input type="number" id="guests" name="guests" required min="1" max="50" step="1" value="2">
+                    </p>
+                    
+                    <p>
+                        <label for="drink">Th&#7913;c u&#7889;ng y&ecirc;u th&iacute;ch:</label><br>
+                        <input type="text" id="drink" name="drink" list="drinks" placeholder="Chọn hoặc nhập">
+                        <datalist id="drinks">
+                            <option value="Cà phê đen">
+                            <option value="Cà phê sữa đá">
+                            <option value="Bạc xỉu">
+                            <option value="Trà đá">
+                        </datalist>
+                    </p>
+                    
+                    <p>
+                        <label for="location">Chi nh&aacute;nh:</label><br>
+                        <select id="location" name="location">
+                            <optgroup label="Quận 8">
+                                <option value="p5">Phường 5 - Chánh Hưng</option>
+                                <option value="p4">Phường 4 - Hưng Phú</option>
+                            </optgroup>
+                            <optgroup label="Quận 7">
+                                <option value="pmt">Phú Mỹ Hưng</option>
+                            </optgroup>
+                        </select>
+                    </p>
+                    
+                    <p>
+                        <label>Khu v&#7921;c ng&#7891;i:</label><br>
+                        <input type="radio" id="indoor" name="seating" value="indoor" checked>
+                        <label for="indoor">Trong nh&agrave;</label>
+                        <input type="radio" id="outdoor" name="seating" value="outdoor">
+                        <label for="outdoor">Ngo&agrave;i tr&#7901;i</label>
+                    </p>
+                    
+                    <p>
+                        <label for="budget">Ng&acirc;n s&aacute;ch (VND):</label><br>
+                        <input type="range" id="budget" name="budget" min="20000" max="200000" step="10000" value="50000" oninput="budgetOutput.value = this.value + ' VND'">
+                        <output id="budgetOutput">50000 VND</output>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Th&ocirc;ng Tin Kh&aacute;c</legend>
+                    
+                    <p>
+                        <label>D&#7883;ch v&#7909; quan t&acirc;m:</label><br>
+                        <input type="checkbox" id="wifi" name="services[]" value="wifi">
+                        <label for="wifi">Wi-Fi</label>
+                        <input type="checkbox" id="parking" name="services[]" value="parking">
+                        <label for="parking">B&atilde;i xe</label>
+                        <input type="checkbox" id="takeaway" name="services[]" value="takeaway">
+                        <label for="takeaway">Mang &#273;i</label>
+                    </p>
+                    
+                    <p>
+                        <label for="favcolor">M&agrave;u y&ecirc;u th&iacute;ch:</label><br>
+                        <input type="color" id="favcolor" name="favcolor" value="#6d4c41">
+                    </p>
+                    
+                    <p>
+                        <label for="attachment">&#272;&iacute;nh k&egrave;m t&#7853;p tin:</label><br>
+                        <input type="file" id="attachment" name="attachment" accept=".jpg,.png,.pdf">
+                    </p>
+                    
+                    <p>
+                        <label for="message">L&#7901;i nh&#7855;n: *</label><br>
+                        <textarea id="message" name="message" rows="4" cols="40" required placeholder="Nhập nội dung tin nhắn..."></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Ti&#7871;n &#272;&#7897; Ho&agrave;n Th&agrave;nh</legend>
+                    <p>
+                        <label for="formProgress">Ti&#7871;n &#273;&#7897;:</label>
+                        <progress id="formProgress" value="0" max="100">0%</progress>
+                        <span id="progressText">0%</span>
+                    </p>
+                    <p>
+                        <label for="satisfaction">M&#7913;c h&agrave;i l&ograve;ng:</label>
+                        <meter id="satisfaction" value="0.7" min="0" max="1" low="0.3" high="0.7" optimum="0.9">70%</meter>
+                    </p>
+                </fieldset>
+
+                <p style="margin-top: 15px;">
+                    <button type="submit">G&#7917;i</button>
+                    <button type="reset">X&oacute;a</button>
+                </p>
+            </form>
+
+            <script>
+            (function() {
+                var form = document.getElementById('bookingForm');
+                var progress = document.getElementById('formProgress');
+                var progressText = document.getElementById('progressText');
+                var requiredFields = form.querySelectorAll('[required]');
+                
+                function updateProgress() {
+                    var filled = 0;
+                    requiredFields.forEach(function(field) {
+                        if (field.value.trim() !== '') filled++;
+                    });
+                    var percent = Math.round((filled / requiredFields.length) * 100);
+                    progress.value = percent;
+                    progressText.textContent = percent + '%';
+                }
+                
+                requiredFields.forEach(function(field) {
+                    field.addEventListener('input', updateProgress);
+                });
+                
+                form.addEventListener('reset', function() {
+                    setTimeout(updateProgress, 10);
+                });
+            })();
+            </script>
+
+            <div class="info-box">
+                <p><strong>M&#7865;o:</strong> G&#7885;i &#273;i&#7879;n tr&#432;&#7899;c n&#7871;u b&#7841;n &#273;&#7871;n v&#7899;i nh&oacute;m &#273;&ocirc;ng (tr&ecirc;n 10 ng&#432;&#7901;i) &#273;&#7875; ch&uacute;ng t&ocirc;i chu&#7849;n b&#7883; ch&#7895; ng&#7891;i.</p>
+            </div>
+        </div>
+
+        <div id="footer">
+            <p>&copy; 2024 Cafe C&acirc;y B&agrave;ng &mdash; Ph&#432;&#7901;ng 5, Ch&aacute;nh H&#432;ng, Qu&#7853;n 8, TP.HCM</p>
+            <p><a href="contact.html">Li&ecirc;n h&#7879;</a> | <a href="faq.html">FAQ</a></p>
+        </div>
+    </div>
+</body>
+</html>

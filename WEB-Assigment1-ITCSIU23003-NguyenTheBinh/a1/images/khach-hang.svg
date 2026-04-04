@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#efebe9"/>
+  <rect x="0" y="200" width="400" height="100" fill="#d7ccc8"/>
+  <rect x="120" y="180" width="160" height="50" fill="#8d6e63" rx="3"/>
+  <rect x="100" y="175" width="200" height="5" fill="#6d4c41" rx="2"/>
+  <circle cx="160" cy="170" r="5" fill="#4e342e"/>
+  <circle cx="240" cy="170" r="5" fill="#4e342e"/>
+  <circle cx="150" cy="100" r="20" fill="#ffcc80"/>
+  <rect x="135" y="120" width="30" height="55" fill="#42a5f5" rx="3"/>
+  <circle cx="250" cy="100" r="20" fill="#ffcc80"/>
+  <rect x="235" y="120" width="30" height="55" fill="#ef5350" rx="3"/>
+  <rect x="170" y="165" width="15" height="10" fill="#4e342e" rx="2"/>
+  <rect x="215" y="165" width="15" height="10" fill="#4e342e" rx="2"/>
+  <text x="200" y="270" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4e342e">Kh&#225;ch h&#224;ng t&#7841;i qu&#225;n</text>
+</svg>
